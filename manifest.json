@@ -1,0 +1,17 @@
+{
+  "name": "Voice Pac-Man",
+  "short_name": "VoicePac",
+  "description": "Voice-controlled Pac-Man powered by edge LLM",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#FFFF00",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23FFFF00'/><polygon points='50,50 95,25 95,75' fill='%23000'/></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

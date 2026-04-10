@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Voice Pac-Man</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+    <div id="game-container">
+      <div id="pacman"></div>
+    </div>
+
+    <div id="voice-panel">
+      <div id="transcript"></div>
+      <div id="controls">
+        <button id="start-btn">NEW GAME</button>
+        <button id="mic-btn" aria-label="Toggle microphone">&#x1F3A4;</button>
+      </div>
+      <form id="text-form" autocomplete="off">
+        <input id="text-input" type="text" placeholder="Type a command... (e.g. &quot;go left&quot;)" />
+      </form>
+      <div id="status">Type or tap mic for voice</div>
+      <div id="llm-status"></div>
+    </div>
+  </div>
+
+  <!-- Shim for font face loading -->
+  <div style="font-family:BDCartoonShoutRegular;position:absolute;visibility:hidden">.</div>
+
+  <script src="pacman.js"></script>
+  <script src="voice.js"></script>
+  <script src="llm.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js")
+    }
+  </script>
+
+</body>
+</html>

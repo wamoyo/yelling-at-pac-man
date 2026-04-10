@@ -1,0 +1,9 @@
+pacman-ref/
+tools/
+models/
+*.pem
+__pycache__/
+.venv/
+server.py
+whisper-server.py
+/tmp/
